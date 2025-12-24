@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Monsieur+La+Doulaise&family=Roboto:ital,wght@0,100..900;1,100..900&family=Seymour+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="all-container">
+      <div>
+        <h1
+          class="monsieur-la-doulaise-regular"
+          style="color: #ffbf1c; font-size: 40px"
+        >
+          General questions
+        </h1>
+      </div>
+
+      <div class="container">
+        <div class="question" onclick="toggleContent(this)">
+          <div>Do you accept all credit cards?</div>
+          <div class="toggle-btn">+</div>
+        </div>
+        <div class="content">yes we do accept all bank's credit card.</div>
+      </div>
+
+      <div class="container">
+        <div class="question" onclick="toggleContent(this)">
+          <div>Do You Support local farmers?</div>
+          <div class="toggle-btn">+</div>
+        </div>
+        <div class="content">
+          no we take all our vegetables from china because it is cheap
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="question" onclick="toggleContent(this)">
+          <div>do you use organic ingredients?</div>
+          <div class="toggle-btn">+</div>
+        </div>
+        <div class="content">
+          no we don't. we use chemical supplyment added ingredients
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
